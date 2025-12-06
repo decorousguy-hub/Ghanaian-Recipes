@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:  sans-serif; 
+    color: #333;
+    background-color: #f4f4f9; 
+    padding: 20px;
+}
+
+h1 {
+    font-weight: 700;
+    text-align: center;
+    font-size: clamp(2rem, 8vw, 4rem); 
+    color: #A52A2A; 
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.recipe-card {
+    display: flex;
+    flex-direction: row;
+    max-width: 1200px;
+    margin: 0 auto 1rem auto;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.image-section {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.image-section img:hover {
+    transform: scale(1.05); 
+}
+
+.image-section h2 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    padding: 10px;
+    font-size: 1.5rem;
+    background-color: rgba(0, 0, 0, 0.6); 
+    color: white;
+    margin: 0;
+    font-weight: 400;
+}
+
+.details-section {
+    flex: 1;
+    padding: 2rem;
+}
+
+.deets-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 10px 0;
+}
+
+.deets-boxes {
+    flex: 1;
+    text-align: center;
+    padding: 10px 5px;
+    border: none;
+    border-radius: 12px;
+    background-color: #F5DEB3; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.deets-boxes-title {
+    font-size: 0.9rem;
+    color: #777;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+}
+
+.deets-boxes-value {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #A52A2A;
+}
+
+.bottom-container {
+    display: flex;
+    gap: 30px; 
+}
+
+.ingredient-container,
+.instruction-container {
+    flex: 1;
+}
+
+h3 {
+    padding: 10px 0;
+    font-size: 1.8rem;
+    color: #A52A2A; 
+    border-bottom: 2px solid #F5DEB3; 
+    margin-bottom: 15px;
+}
+
+ul, ol {
+    padding-left: 20px; 
+    list-style-position: inside;
+}
+
+li {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.instruction-container ol {
+    list-style-type: none; 
+    counter-reset: step-counter; 
+}
+
+.instruction-container ol li {
+    counter-increment: step-counter; 
+    padding-left: 30px;
+    position: relative;
+}
+
+.instruction-container ol li::before {
+    content: counter(step-counter); 
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 25px;
+    height: 25px;
+    background-color: #A52A2A; 
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
